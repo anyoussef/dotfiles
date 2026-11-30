@@ -15,7 +15,17 @@
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
 
-            # Packages here
+            # HOW TO ADD PACKAGES
+            # - Regular tools: add the name, e.g. redis, git, jq
+            #   Find names with: nix search nixpkgs <name>
+            # - Python with libraries (swap in the version you want):
+            #   (python314.withPackages (ps: with ps; [
+            #     requests
+            #     pytest
+            #   ]))
+            #   Find library names with: nix search nixpkgs python314Packages.<name>
+            # - After editing, exit and run `nix develop` again.
+            # - In a git repo, new files must be `git add`ed for flakes to see them.
 
           ];
 
