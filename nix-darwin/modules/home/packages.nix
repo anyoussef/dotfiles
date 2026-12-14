@@ -1,6 +1,7 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
     cargo
+    gh
     claude-code
     curl
     docker
